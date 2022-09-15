@@ -12,9 +12,9 @@ Varmuuskopioinnin suunnittelussa huomioitava:
 
 Palauttaminen:
 
-** Differentaalivarmistusstrategiassa ** palautetaan ensin täysvarmistus ja siihen viimeinen differentaalivarmistus. Ajan myötä differentaalivarmistusten ottamiseen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin kun varmistusta ollaan ottamassa.
+**Differentaalivarmistusstrategiassa** palautetaan ensin täysvarmistus ja siihen viimeinen differentaalivarmistus. Ajan myötä differentaalivarmistusten ottamiseen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin kun varmistusta ollaan ottamassa.
 
-** Inkrementaalivarmistuksessa ** palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä" , mutta palautusaika on yleensä pidempi kuin differentaalivarmistuus tekniikassa.
+**Inkrementaalivarmistuksessa** palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä" , mutta palautusaika on yleensä pidempi kuin differentaalivarmistuus tekniikassa.
 
 ### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
 
@@ -28,3 +28,4 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrentaalikopiot + häntäloki (tail log).
 
+**Palauttamista pitää säännöllisesti testata testiympäristössä**, varmistus median sisältö pitää myös verrata alkuperäiseen mediaan -> verify.
