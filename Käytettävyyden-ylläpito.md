@@ -22,4 +22,9 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niide
 1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redundant Array of Inexpensive Disks), Esim peilaus (mirroring) tai kahdennus (duplexing)
 [RAID-tasot wikipediassa](https://en.wikipedia.org/wiki/Standard_RAID_levels)
 
-2. Ryvästämälla palvelimia (clustering): samat tiedot tallennetaan useamman eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication)
+2. Ryvästämälla palvelimia (clustering): samat tiedot tallennetaan useamman eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication).
+
+3. Tapahtumankäsittelyä (Transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset (CUD, Create, Update, delete) kirjoitetaan tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon (transaction log), joka sijoitetaan eri fyysiselle levylle tai palvelimelle kuin varsinainen tietokanta.
+
+Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrentaalikopiot + häntäloki (tail log).
+
