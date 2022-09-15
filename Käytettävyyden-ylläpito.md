@@ -20,3 +20,6 @@ Palauttaminen:
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
 1. Vikasietoisilla levyalijärjestelmillä -> **RAID** (Redundant Array of Inexpensive Disks), Esim peilaus (mirroring) tai kahdennus (duplexing)
+[RAID-tasot wikipediassa](https://en.wikipedia.org/wiki/Standard_RAID_levels)
+
+2. Ryvästämälla palvelimia (clustering): samat tiedot tallennetaan useamman eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication)
