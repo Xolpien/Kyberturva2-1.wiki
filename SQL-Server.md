@@ -28,4 +28,10 @@ DBAnalysis | User | SQL Server Analysis service
 DBIntegration | User | SQL Intergration services (SIS)
 DBServer | User | SQL Database engine
 
-Kaikkien palvelutunnusten salasana on : Q2werty
+Kaikkien palvelutunnusten salasana on : `Q2werty`.
+
+## Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
+| Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SQL Server | | Domain | Yes |    Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |    
