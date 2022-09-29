@@ -16,7 +16,7 @@ Backup: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
 
 Konfiguraatio: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112533\ConfigurationFile.ini
 ```
-Täydellinen konfiguraatio löytyy [Tästä]https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/blob/main/SQLServerConfiguration.txt
+Täydellinen konfiguraatio löytyy [[Tästä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/blob/main/SQLServerConfiguration.txt)]https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/blob/main/SQLServerConfiguration.txt
 
 ## SQL Server -palvelutilit
 Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
@@ -35,3 +35,19 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, j
 | Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SQL Server | | Domain | Yes |    Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |    
+
+## SQL Server Protokollat
+Palvelimella on käytössä seuraavat protokollat:
+
+| Protocol name | Status |
+|---|---|
+Shared memory | Enabled
+Name Pipes | Enabled
+TCP/IP | Enabled
+
+Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
+
+| Name | Order | Enabled |
+Shared Memory | 1 | Enabled
+TCP/IP | 2 | Enabled
+Name Pipes | 3 | Enabled
